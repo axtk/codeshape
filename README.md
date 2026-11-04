@@ -8,7 +8,7 @@ Default entry point: `./index.ts`
 
 Performed tasks:
 
-- `typecheck` (with `tsgo` from `@typescript/native-preview`)
+- `typecheck` (with `tsc v7+` from `typescript`)
 - `lint`, `format` (with `@biomejs/biome`)
   - use `--no-commit` to skip the fix commit
   - use `-m <message>` to set a fix commit message (default: `lint`)

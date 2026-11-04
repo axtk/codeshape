@@ -4,9 +4,9 @@ import { log } from "./utils/log.ts";
 
 export async function runTypeCheck() {
   let t0 = Date.now();
-  log("Typecheck [tsgo]");
+  log("Typecheck [tsc v7+]");
 
-  let { stdout, stderr } = await exec("tsgo --noEmit");
+  let { stdout, stderr } = await exec("tsc --noEmit");
   log(`${formatDuration(Date.now() - t0)}\n`);
 
   if (stdout) console.log(stdout);
