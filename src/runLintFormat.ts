@@ -120,7 +120,9 @@ export async function runLintFormat({
 
   await tempFiles.remove("lint-format");
 
-  if (isGitDir && !stderr && !process.argv.includes("--no-commit")) {
+  let hasError = stderr !== "" && !/^Checked \d+ files in [^\.]+. Fixed \d+ files.\n$/m.test(stderr);
+
+  if (isGitDir && !hasError && !process.argv.includes("--no-commit")) {
     try {
       await exec("git add *");
 
