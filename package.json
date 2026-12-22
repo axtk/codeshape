@@ -28,12 +28,12 @@
   "author": "axtk",
   "license": "MIT",
   "dependencies": {
-    "@biomejs/biome": "2.6.5",
+    "@biomejs/biome": "2.6.12",
     "dateshape": "^1.1.2",
-    "tsdown": "^0.23.5",
-    "typescript": "^7.0.2"
+    "tsdown": "^0.23.11",
+    "typescript": "^7.1.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.12"
   }
 }
